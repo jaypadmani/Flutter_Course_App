@@ -1,25 +1,63 @@
+<div align="center">
 
-# Flutter Course Completion - The Complete Flutter Development Bootcamp with Dart
+# Flutter Course Apps
 
-## Course Details
+**Practice apps from The Complete Flutter Development Bootcamp with Dart.**
 
-Course Name: The Complete Flutter Development Bootcamp with Dart
+![Framework](https://img.shields.io/badge/Framework-Flutter-02569B?logo=flutter&logoColor=white)
+![Language](https://img.shields.io/badge/Language-Dart-0175C2?logo=dart&logoColor=white)
+![Course](https://img.shields.io/badge/Course-Completed-success)
 
-Instructor: Angela Yu
+</div>
 
-Course Duration: 29 hours
+## About
 
-Completion Certificate: https://udemy-certificate.s3.amazonaws.com/image/UC-93fb921e-6abc-48cd-b50b-b7b1d27a996a.jpg?v=1677830804000
-## Getting Started
+These are the apps I built while completing Angela Yu's 29-hour Flutter course. They start with simple layouts and move on to state, APIs and Firebase.
 
-Clone the repository to your local machine using the following command:
+[View my completion certificate](https://udemy-certificate.s3.amazonaws.com/image/UC-93fb921e-6abc-48cd-b50b-b7b1d27a996a.jpg?v=1677830804000)
 
-  git clone https://github.com/jaypadmani/Flutter_Course_App
-## License
+## Apps
 
-The code and resources provided in this repository are for educational purposes only and subject to the MIT License. Make sure to review and respect the license terms when using or modifying the code.
+| App | Folder | Practises |
+|---|---|---|
+| I Am Rich | `i_am_rich` | First app, images |
+| I Am Poor | `i_am_poor` | Layout practice |
+| Mi Card | `mi_card` | Personal card layout |
+| Row and Column Challenge | `Row_coloum_chllange` | Rows and columns |
+| Dicee | `Dicee` | State and random numbers |
+| Magic 8 Ball | `magic_8_ball` | Stateful widgets |
+| Xylophone | `xylphone` | Playing sounds |
+| Quizzler | `quizzler` | Quiz logic and alerts |
+| Destini | `destini` | Branching story |
+| BMI Calculator | `bmi_calculator` | Custom widgets and multiple screens |
+| Clima | `clima` | Location and weather API |
+| Bitcoin Ticker | `bitcoin_tracker` | Live prices from an API |
+| Flash Chat | `flash_chat` | Firebase Authentication and Firestore |
+| Todoey | `todoey` | Task list layout |
+
+## Getting started
+
+**You need:** a Flutter SDK that matches the version range in each app's `pubspec.yaml`.
+
+Each folder is a separate Flutter app. For example, to run Dicee:
+
+```bash
+git clone https://github.com/jaypadmani/Flutter_Course_App.git
+cd Flutter_Course_App/Dicee
+flutter pub get
+flutter run
+```
+
+Clima and Bitcoin Ticker need your own API keys, and Flash Chat needs a Firebase project.
+
 ## Acknowledgements
 
-Special thanks to the course instructor, Angela Yu, for creating this comprehensive Flutter course on Udemy. Her expertise and dedication have helped countless individuals learn Flutter and improve their mobile development skills.
+Thanks to **Angela Yu**, who created the course and its projects.
 
-If you have any questions or need assistance, feel free to reach out to the instructor or fellow course participants via the course's communication channels. Happy coding with Flutter!
+## License
+
+For educational use, under the [MIT License](https://choosealicense.com/licenses/mit/).
+
+## Author
+
+**Jay Padmani** · [GitHub](https://github.com/jaypadmani)
